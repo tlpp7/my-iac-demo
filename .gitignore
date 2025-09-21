@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# venv
+app/venv/
+
+# Logs
+/var/log/flaskapp/
+/*.log
+*.gz
+
+# Ansible tmp
+*.retry
+
+# Terraform
+tf/.terraform/
+tf/.terraform.lock.hcl
+tf/terraform.tfstate
+tf/terraform.tfstate.*

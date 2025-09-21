@@ -1,0 +1,12 @@
+- hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Déployer index.html depuis template
+      become: yes
+      template:
+        src: /home/thoma22/iac-demo/ansible/templates/index.html.j2
+        dest: /var/www/demo/index.html
+        owner: www-data
+        group: www-data
+        mode: '0644'
+        force: yes
